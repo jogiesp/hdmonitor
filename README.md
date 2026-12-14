@@ -106,7 +106,6 @@ The topic names are in German, kept as in the original setup. Edit the `pub` lin
 - On some WD Green and Caviar drives a separate timer (idle3) controls the parking. APM does not help there, the tool `idle3ctl` may.
 - The scripts run as root. Please read them before use. Use at your own risk, no warranty.
 
-## Screenshot
 
 ## Screenshot
 
