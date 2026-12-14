@@ -108,4 +108,6 @@ The topic names are in German, kept as in the original setup. Edit the `pub` lin
 
 ## Screenshot
 
+## Screenshot
+
 ![ioBroker visualization](visualisierung.jpg)
