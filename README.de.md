@@ -103,3 +103,7 @@ Alle Topics liegen unter `hdd/extern/` (im Skript änderbar). In ioBroker ersche
 - Mit APM 254 ist der Stromverbrauch im Leerlauf etwas höher.
 - Bei manchen WD-Green- und Caviar-Platten steuert ein eigener Timer (idle3) das Parken. Dort reicht APM nicht, das Tool `idle3ctl` kann helfen.
 - Die Skripte laufen als root. Bitte vor dem Einsatz lesen. Nutzung auf eigene Verantwortung, keine Gewähr.
+
+## Screenshot
+
+![ioBroker visualization](visualisierung.jpg)
