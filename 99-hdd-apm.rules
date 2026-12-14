@@ -1,0 +1,9 @@
+# /etc/udev/rules.d/99-hdd-apm.rules
+# Sets Advanced Power Management (APM) to 254 so the drive does not
+# constantly park its heads when idle.
+#
+# Replace 0xXXXXXXXXXXXXXXXX with the WWN of your drive:
+#   ls -l /dev/disk/by-id/ | grep wwn | grep -v part
+# (it is listed there as wwn-0x..., enter only the 0x... part here)
+
+ACTION=="add|change", SUBSYSTEM=="block", KERNEL=="sd[a-z]", ENV{ID_WWN}=="0xXXXXXXXXXXXXXXXX", RUN+="/usr/sbin/hdparm -B 254 /dev/%k"
